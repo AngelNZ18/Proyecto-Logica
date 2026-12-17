@@ -108,7 +108,7 @@ Proyecto final de Lógica, desarrollado con fines educativos en la Universidad I
 - Nuñez Zamudio Angel
 - Toriz Alva Nayib Alexis
 
-Este repositorio es un fork de [Mangel1800/Proyecto-Logica](https://github.com/Mangel1800/Proyecto-Logica) y se conserva como parte del portafolio académico de uno de sus integrantes.
+Este repositorio es un fork de [Mangel1800/Proyecto-Logica](https://github.com/Mangel1800/Proyecto-Logica) y se conserva como parte del portafolio académico.
 
 ## Licencia
 
